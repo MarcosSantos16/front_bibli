@@ -1,0 +1,90 @@
+/* styleee.css */
+body {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    background-color: #f8f4e8;
+    color: #3a3226;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+h1 {
+    color: #4a3f35;
+    margin: 2rem 0 1.5rem;
+    font-size: 2.2rem;
+    text-align: center;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+h1::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100px;
+    height: 3px;
+    background-color: #8b7355;
+}
+
+form {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 500px;
+    border-top: 5px solid #8b7355;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #d4c9b1;
+    border-radius: 4px;
+    font-size: 1rem;
+    font-family: 'Georgia', serif;
+    color: #4a3f35;
+    background-color: #faf8f3;
+    transition: all 0.3s ease;
+}
+
+input:focus {
+    outline: none;
+    border-color: #8b7355;
+    box-shadow: 0 0 0 2px rgba(139, 115, 85, 0.2);
+    background-color: white;
+}
+
+input::placeholder {
+    color: #a0998a;
+    font-style: italic;
+}
+
+button {
+    background-color: #8b7355;
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: 'Georgia', serif;
+    width: 100%;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #6d5c46;
+}
+
+button a {
+    color: white;
+    text-decoration: none;
+    display: block;
+}

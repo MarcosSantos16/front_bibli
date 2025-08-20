@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema Biblioteca</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>📚 Sistema de Biblioteca</h1>
+
+    <section>
+        <h2>Cadastro de Usuários</h2>
+        <input type="text" id="nomeUsuario" placeholder="Nome">
+        <input type="email" id="emailUsuario" placeholder="E-mail">
+        <button onclick="cadastrarUsuario()">Cadastrar</button>
+        <ul id="listaUsuarios"></ul>
+    </section>
+
+    <section>
+        <h2>Cadastro de Livros</h2>
+        <input type="text" id="tituloLivro" placeholder="Título">
+        <input type="text" id="autorLivro" placeholder="Autor">
+        <input type="text" id="categoriaLivro" placeholder="Categoria">
+        <input type="number" id="anoLivro" placeholder="Ano">
+        <button onclick="cadastrarLivro()">Cadastrar</button>
+        <ul id="listaLivros"></ul>
+    </section>
+
+    <section>
+        <h2>Empréstimos</h2>
+        <input type="text" id="usuarioEmprestimo" placeholder="Usuárioemprestimo">
+        <input type="text" id="livroEmprestimo" placeholder="livroEmprestimo">
+        <input type="date" id="dataDevolucao">
+        <button onclick="registrarEmprestimo()">Registrar</button>
+        <ul id="listaEmprestimos"></ul>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

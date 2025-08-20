@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerenciamento de Empréstimos</title>
+    <link rel="stylesheet" href="style4.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Gerenciamento de Empréstimos</h1>
+        
+        <div class="tabs">
+            <button class="tab active" data-status="Ativo">Ativos</button>
+            <button class="tab" data-status="Devolvido">Devolvidos</button>
+            <button class="tab" data-status="Atrasado">Atrasados</button>
+        </div>
+        
+        <div class="emprestimos-container">
+            <table id="emprestimos-table">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Usuário</th>
+                        <th>Livro</th>
+                        <th>Data Empréstimo</th>
+                        <th>Data Devolução</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+                <tbody id="emprestimos-body">
+                </tbody>
+            </table>
+        </div>
+        
+        <div class="modal" id="edit-modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <h2>Editar Empréstimo</h2>
+                <form id="edit-form">
+                    <input type="hidden" id="edit-id">
+                    <div class="form-group">
+                        <label for="edit-status">Status:</label>
+                        <select id="edit-status" required>
+                            <option value="Ativo">Ativo</option>
+                            <option value="Devolvido">Devolvido</option>
+                            <option value="Atrasado">Atrasado</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="edit-devolucao">Data Devolução:</label>
+                        <input type="date" id="edit-devolucao" required>
+                    </div>
+                    <button type="submit">Salvar</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="gerenciador_emprestimo.js"></script>
+</body>
+</html>
